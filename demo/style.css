@@ -1,0 +1,662 @@
+@font-face {
+  font-family: "KosmosBefore";
+  src: url("./fonts/before.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: block;
+}
+
+/* KosmosAfter грузится через FontFace API в app.js для горячей перезагрузки по кнопке R без кэша */
+
+:root {
+  --bg: #0c0e12;
+  --surface: #12161d;
+  --surface-alt: #0e1117;
+  --control: #191f29;
+  --control-hover: #212936;
+  --border: #232a36;
+  --border-strong: #323c4e;
+  --text: #e6ebf2;
+  --text-muted: #94a1b5;
+  --text-dim: #647287;
+  --cyan: #38bdf8;
+  --cyan-dim: rgba(56, 189, 248, 0.16);
+  --coral: #fb7185;
+  --coral-dim: rgba(251, 113, 133, 0.16);
+  --amber: #f59e0b;
+  --emerald: #34d399;
+  --wght: 700;
+  --fea: normal;
+  --r-sm: 4px;
+  --r-md: 6px;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+  --ui: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--ui);
+  font-size: 13px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+kbd {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-dim);
+  margin-left: 3px;
+}
+
+.mono-readout {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+}
+
+.font-before {
+  font-family: "KosmosBefore", sans-serif;
+  font-weight: var(--wght);
+  font-variation-settings: "wght" var(--wght);
+  font-feature-settings: var(--fea);
+  font-synthesis: none;
+}
+
+.font-after {
+  font-family: "KosmosAfter", sans-serif;
+  font-weight: var(--wght);
+  font-variation-settings: "wght" var(--wght);
+  font-feature-settings: var(--fea);
+  font-synthesis: none;
+}
+
+/* Sticky Toolbar */
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(12, 14, 18, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.toolbar-main,
+.toolbar-features {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-right: 4px;
+}
+
+.brand-name {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+}
+
+.brand-meta {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.control-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.control-label {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.segmented,
+.mini-segmented {
+  display: inline-flex;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 2px;
+  gap: 2px;
+}
+
+.segmented button,
+.mini-segmented button {
+  background: transparent;
+  border: 0;
+  padding: 3px 9px;
+  border-radius: 3px;
+  font-size: 12px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.mini-segmented button {
+  padding: 1px 6px;
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.segmented button:hover,
+.mini-segmented button:hover {
+  color: var(--text);
+}
+
+.segmented button.active,
+.mini-segmented button.active {
+  background: var(--control-hover);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.weight-control input[type="range"] {
+  width: 110px;
+  accent-color: var(--cyan);
+  cursor: pointer;
+}
+
+.weight-control output {
+  min-width: 28px;
+  text-align: right;
+  color: var(--cyan);
+  font-weight: 600;
+}
+
+.preset-pills,
+.feature-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.preset-pills button,
+.feature-pills button,
+.chip-toggle,
+.reload-btn {
+  background: var(--control);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 2px 7px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.preset-pills button:hover,
+.feature-pills button:hover,
+.chip-toggle:hover,
+.reload-btn:hover {
+  background: var(--control-hover);
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
+.preset-pills button.active,
+.feature-pills button.active,
+.chip-toggle.active {
+  background: var(--cyan-dim);
+  border-color: rgba(56, 189, 248, 0.45);
+  color: var(--cyan);
+}
+
+.reload-btn {
+  margin-left: auto;
+  color: var(--text);
+}
+
+.legend-inline {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.swatch {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+
+.swatch-cyan {
+  background: var(--cyan);
+}
+
+.swatch-coral {
+  background: var(--coral);
+  margin-left: 6px;
+}
+
+/* Main Workspace */
+.workspace {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 12px 16px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 12px;
+}
+
+.panel-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.panel-head h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.panel-note {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+/* Section 1: Compact SVG Millimeter Grid Cards */
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 10px;
+}
+
+.card {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 9px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(25, 31, 41, 0.55);
+}
+
+.card-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.card-stat {
+  color: var(--text-muted);
+}
+
+.inline-input {
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  padding: 1px 6px;
+  width: 78px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text);
+}
+
+.inline-input:focus {
+  outline: 1px solid var(--cyan);
+  border-color: var(--cyan);
+}
+
+.svg-stage {
+  height: 192px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0b0d12;
+}
+
+.svg-stage svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.svg-glyph {
+  text-rendering: geometricPrecision;
+  font-synthesis: none;
+  user-select: none;
+}
+
+.svg-layer-cyan {
+  fill: var(--cyan);
+  fill-opacity: 0.78;
+}
+
+.svg-layer-coral {
+  fill: var(--coral);
+  fill-opacity: 0.82;
+  mix-blend-mode: screen;
+}
+
+.svg-layer-single {
+  fill: var(--text);
+  fill-opacity: 0.92;
+}
+
+/* Section 2: Vertical Metrics & Layout */
+.metrics-layout {
+  display: grid;
+  grid-template-columns: 2fr 1.15fr;
+  gap: 12px;
+}
+
+@media (max-width: 1024px) {
+  .metrics-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.metrics-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+@media (max-width: 760px) {
+  .metrics-boxes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.metric-col,
+.ui-check-col {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.metric-col-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.badge-warn {
+  color: var(--coral);
+}
+
+.badge-info {
+  color: var(--cyan);
+}
+
+.lh-sample {
+  font-size: 28px;
+  line-height: normal;
+  background: rgba(56, 189, 248, 0.05);
+  border-top: 1px dashed rgba(251, 113, 133, 0.55);
+  border-bottom: 1px dashed rgba(251, 113, 133, 0.55);
+  padding: 0 4px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.lh-target {
+  line-height: 1.276;
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+.button-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-group-label {
+  width: 46px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.sample-btn {
+  font-size: 15px;
+  line-height: normal;
+  padding: 4px 12px;
+  background: var(--control);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-sm);
+  color: var(--text);
+}
+
+.meta-checklist {
+  margin: 2px 0 0;
+  padding-left: 16px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.meta-checklist code {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text);
+  background: var(--control);
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+/* Section 3: Kerning & Specimen */
+.kern-custom-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kern-group-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin: 6px 0 5px;
+}
+
+.kern-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.kern-tile {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 4px 6px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 62px;
+}
+
+.kern-pair-view {
+  font-size: 28px;
+  line-height: 1.15;
+  letter-spacing: 0;
+  font-kerning: normal;
+}
+
+.kern-val {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 10.5px;
+  color: var(--text-dim);
+}
+
+.kern-val.is-zero {
+  color: var(--coral);
+}
+
+.kern-val.is-kerned {
+  color: var(--emerald);
+}
+
+.kern-val.is-diff {
+  color: var(--cyan);
+}
+
+/* Mode-aware Overlay Stack for DOM Text */
+.overlay-stack {
+  display: grid;
+}
+
+.overlay-stack > .layer-before,
+.overlay-stack > .layer-after {
+  grid-area: 1 / 1;
+}
+
+body[data-mode="before"] .overlay-stack > .layer-before {
+  visibility: visible;
+  color: var(--text);
+}
+
+body[data-mode="before"] .overlay-stack > .layer-after:not(.specimen-editor) {
+  visibility: hidden;
+}
+
+body[data-mode="after"] .overlay-stack > .layer-before {
+  visibility: hidden;
+}
+
+body[data-mode="after"] .overlay-stack > .layer-after {
+  visibility: visible;
+  color: var(--text);
+}
+
+/* Editable Specimen uses KosmosBefore directly in 'before' mode so editing stays live */
+body[data-mode="before"] .specimen-stage > .specimen-mirror {
+  visibility: hidden;
+}
+
+body[data-mode="before"] .specimen-stage > .specimen-editor {
+  visibility: visible;
+  font-family: "KosmosBefore", sans-serif;
+  color: var(--text);
+}
+
+body[data-mode="overlay"] .overlay-stack > .layer-before {
+  visibility: visible;
+  color: rgba(251, 113, 133, 0.82);
+}
+
+body[data-mode="overlay"] .overlay-stack > .layer-after {
+  visibility: visible;
+  color: rgba(56, 189, 248, 0.85);
+  mix-blend-mode: screen;
+}
+
+.specimen-wrap {
+  margin-top: 10px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.specimen-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.specimen-headline,
+#specimenHeadlineMirror {
+  font-size: 26px;
+  line-height: 1.24;
+  outline: none;
+}
+
+.specimen-body,
+#specimenBodyMirror {
+  font-size: 16px;
+  line-height: 1.45;
+  outline: none;
+  color: var(--text-muted);
+}
+
+body[data-mode="overlay"] .specimen-body {
+  color: rgba(56, 189, 248, 0.85);
+}
+
+.specimen-mirror {
+  pointer-events: none;
+  user-select: none;
+  white-space: pre-wrap;
+}
+
+.specimen-editor {
+  white-space: pre-wrap;
+}
+
+.specimen-editor:focus {
+  background: rgba(56, 189, 248, 0.03);
+  border-radius: 3px;
+}

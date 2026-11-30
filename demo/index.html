@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kosmos Grotesk · Инспектор шрифта</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-mode="before">
+  <header class="toolbar">
+    <div class="toolbar-main">
+      <div class="brand">
+        <span class="brand-name">Kosmos Grotesk</span>
+        <span class="brand-meta" id="fontStatus">загрузка WOFF2…</span>
+      </div>
+
+      <div class="control-group" role="group" aria-label="Режим сравнения">
+        <div class="segmented" id="modeSwitch">
+          <button type="button" data-mode="before" class="active" title="Исходный слепок before.woff2 (клавиша 1)">Before <kbd>1</kbd></button>
+          <button type="button" data-mode="after" title="Текущая сборка after.woff2 (клавиша 2)">After <kbd>2</kbd></button>
+          <button type="button" data-mode="overlay" title="Наложение Before + After (клавиша 3)">Overlay <kbd>3</kbd></button>
+        </div>
+      </div>
+
+      <div class="control-group weight-control">
+        <label for="weightSlider" class="control-label">wght</label>
+        <input type="range" id="weightSlider" min="300" max="700" step="1" value="700">
+        <output id="weightValue" for="weightSlider" class="mono-readout">700</output>
+        <div class="preset-pills" id="weightPresets">
+          <button type="button" data-wght="300">300</button>
+          <button type="button" data-wght="400">400</button>
+          <button type="button" data-wght="500">500</button>
+          <button type="button" data-wght="700" class="active">700</button>
+        </div>
+      </div>
+
+      <button type="button" class="reload-btn" id="reloadAfterBtn" title="Перечитать after.woff2 без сброса кэша (клавиша R)">
+        ↻ after.woff2 <kbd>R</kbd>
+      </button>
+    </div>
+
+    <div class="toolbar-features">
+      <span class="control-label">OpenType</span>
+      <div class="feature-pills" id="featureBar">
+        <button type="button" data-fea="ss01" title="Одночастная a / а">ss01</button>
+        <button type="button" data-fea="ss02" title="Альтернативная g">ss02</button>
+        <button type="button" data-fea="ss03" title="Прямой хвост y / у">ss03</button>
+        <button type="button" data-fea="ss04" title="Геометрические B / Б / В / D">ss04</button>
+        <button type="button" data-fea="ss05" title="Засечки у прописной I / І / Ї">ss05</button>
+        <button type="button" data-fea="salt" title="Стилистические альтернативы">salt</button>
+        <button type="button" data-fea="case" title="Подъём знаков под прописные">case</button>
+        <button type="button" data-fea="tnum" title="Табличные цифры">tnum</button>
+        <button type="button" data-fea="onum" title="Минускульные цифры">onum</button>
+        <button type="button" data-fea="zero" title="Перечёркнутый ноль">zero</button>
+        <button type="button" data-fea="frac" title="Дроби">frac</button>
+      </div>
+      <div class="legend-inline" id="legendHint">
+        <span class="swatch swatch-cyan"></span><span id="legendCyan">Латиница (эталон)</span>
+        <span class="swatch swatch-coral"></span><span id="legendCoral">Кириллица (тест)</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Секция 1: Миллиметровка 1000 UPM -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Миллиметровка глифов (сетка 1000 UPM, координаты .glif)</h2>
+        <span class="panel-note">Шаг сетки: 50 / 100 UPM · 0 базовая · 700 прописные · -214 выносные · 984 / -292 целевые Typo</span>
+      </div>
+
+      <div class="grid-cards">
+        <!-- 1. B vs В -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-title">B vs В · совмещение контура</span>
+            <span class="card-stat mono-readout" id="statBV">w: —</span>
+          </header>
+          <div class="svg-stage" id="svgBV"></div>
+        </article>
+
+        <!-- 2. Микроскоп B vs В -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-title">Микроскоп угла (0, 0) · сдвиг -4, -1</span>
+            <div class="card-tools">
+              <div class="mini-segmented" id="microZoom">
+                <button type="button" data-zoom="12" class="active">12×</button>
+                <button type="button" data-zoom="24">24×</button>
+              </div>
+            </div>
+          </header>
+          <div class="svg-stage" id="svgMicro"></div>
+        </article>
+
+        <!-- 3. Диакритика прописных -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-title">Á vs А́ О́ · класс @Uppercase в ccmp</span>
+            <span class="card-stat mono-readout">U+0301</span>
+          </header>
+          <div class="svg-stage" id="svgAcute"></div>
+        </article>
+
+        <!-- 4. ss05: I vs І Ї -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-title">I vs І Ї · засечки в фиче ss05</span>
+            <button type="button" class="chip-toggle active" id="localSs05" title="Переключить ss05 локально на карточке">ss05: вкл</button>
+          </header>
+          <div class="svg-stage" id="svgSs05"></div>
+        </article>
+
+        <!-- 5. salt: a vs а -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-title">a vs а · паритет фичи salt с ss01</span>
+            <button type="button" class="chip-toggle active" id="localSalt" title="Переключить salt локально на карточке">salt: вкл</button>
+          </header>
+          <div class="svg-stage" id="svgSalt"></div>
+        </article>
+
+        <!-- 6. Выносные и произвольная строка -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-title">Вылеты за Typo 700 · свои глифы</span>
+            <input type="text" id="customGridInput" class="inline-input" value="бЙЁру" maxlength="6" aria-label="Свои символы для миллиметровки">
+          </header>
+          <div class="svg-stage" id="svgCustom"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Секция 2: Вертикальные метрики и паспорт -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Вертикальные метрики OS/2 Typo и поведение в вёрстке</h2>
+        <span class="panel-note">Проверка флага USE_TYPO_METRICS при line-height: normal (28px)</span>
+      </div>
+
+      <div class="metrics-layout">
+        <div class="metrics-boxes">
+          <div class="metric-col">
+            <div class="metric-col-head">
+              <span>Before (before.woff2)</span>
+              <span class="mono-readout badge-warn" id="lhBeforeStat">—</span>
+            </div>
+            <div class="lh-sample font-before" id="lhBeforeBox">Йошкар-Ола, Щучье<br>Брянск, Рубцовск</div>
+          </div>
+
+          <div class="metric-col">
+            <div class="metric-col-head">
+              <span>After (after.woff2)</span>
+              <span class="mono-readout badge-info" id="lhAfterStat">—</span>
+            </div>
+            <div class="lh-sample font-after" id="lhAfterBox">Йошкар-Ола, Щучье<br>Брянск, Рубцовск</div>
+          </div>
+
+          <div class="metric-col">
+            <div class="metric-col-head">
+              <span>Эталон оригинала (1.276em)</span>
+              <span class="mono-readout" id="lhTargetStat">—</span>
+            </div>
+            <div class="lh-sample font-after lh-target" id="lhTargetBox">Йошкар-Ола, Щучье<br>Брянск, Рубцовск</div>
+          </div>
+        </div>
+
+        <div class="ui-check-col">
+          <div class="metric-col-head">
+            <span>Кнопки с line-height: normal и чек-лист метаданных</span>
+          </div>
+          <div class="button-row">
+            <div class="btn-group-label">Before:</div>
+            <button type="button" class="sample-btn font-before">Йошкар-Ола</button>
+            <button type="button" class="sample-btn font-before">Бюджет 2026</button>
+          </div>
+          <div class="button-row">
+            <div class="btn-group-label">After:</div>
+            <button type="button" class="sample-btn font-after">Йошкар-Ола</button>
+            <button type="button" class="sample-btn font-after">Бюджет 2026</button>
+          </div>
+          <ul class="meta-checklist">
+            <li><span class="mono-readout">OS/2 Typo</span>: <code>700 / -214</code> (0.914em) → <code>984 / -292</code> (1.276em)</li>
+            <li><span class="mono-readout">fvar.wght</span>: default <code>700</code> (Bold) → default <code>300</code> (Light, как в v2.0)</li>
+            <li><span class="mono-readout">Bold styleMap</span>: <code>regular</code> → <code>bold</code> + чистка <code>glyphOrder</code></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 3: Кернинг и текстовый полигон -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Матрица кернинга (автозамер GPOS в UPM) и наборный текст</h2>
+        <div class="kern-custom-wrap">
+          <label for="customPairInput" class="control-label">Своя пара:</label>
+          <input type="text" id="customPairInput" class="inline-input" value="Гд" maxlength="4">
+          <span class="mono-readout" id="customPairStat">0</span>
+        </div>
+      </div>
+
+      <div class="kern-group-label">Латинский эталон (существующий кернинг оригинала в UPM)</div>
+      <div class="kern-grid kern-grid-latin" id="kernGridLatin"></div>
+
+      <div class="kern-group-label">Кириллические диагностические пары (в исходнике форка везде 0 UPM)</div>
+      <div class="kern-grid" id="kernGridCyr"></div>
+
+      <div class="specimen-wrap">
+        <div class="specimen-head">
+          <span>Редактируемый полигон (кликни и печатай, работают все фичи и Overlay)</span>
+          <span class="mono-readout" id="activeFeaturesReadout">font-feature-settings: normal</span>
+        </div>
+        <div class="overlay-stack specimen-stage">
+          <div class="layer-before font-before specimen-mirror" id="specimenHeadlineMirror" aria-hidden="true"></div>
+          <div class="layer-after font-after specimen-editor specimen-headline" id="specimenHeadline" contenteditable="true" spellcheck="false">Космос Гротеск 2026: полёт нормальный — Київ, Івано-Франківськ, Йошкар-Ола</div>
+        </div>
+        <div class="overlay-stack specimen-stage">
+          <div class="layer-before font-before specimen-mirror" id="specimenBodyMirror" aria-hidden="true"></div>
+          <div class="layer-after font-after specimen-editor specimen-body" id="specimenBody" contenteditable="true" spellcheck="false">Геометрический гротеск с открытой апертурой: ТА ТО РА УА КО ХО ГД Го Га Тд ДА ЛА «Аэропорт» №42, 1280×800, 3/4, 0123456789. Проверяй ритм прописных и строчных букв, диакритику А́ Е́ О́ У́ І Ї Ґ Є Ђ Ћ и плотность набора на любом значении оси wght от 300 до 700.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
