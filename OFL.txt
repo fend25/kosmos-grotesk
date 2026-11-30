@@ -1,3 +1,5 @@
+Copyright 2026 Alexander Saft
+Copyright 2022 Ravid Balaliev
 Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

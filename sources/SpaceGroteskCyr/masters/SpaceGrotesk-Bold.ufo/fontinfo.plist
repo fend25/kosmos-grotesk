@@ -7,11 +7,11 @@
   <key>capHeight</key>
   <integer>700</integer>
   <key>copyright</key>
-  <string>Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)</string>
+  <string>Copyright 2026 Alexander Saft. Copyright 2022 Ravid Balaliev. Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)</string>
   <key>descender</key>
   <integer>-214</integer>
   <key>familyName</key>
-  <string>Space Grotesk</string>
+  <string>Kosmos Grotesk</string>
   <key>guidelines</key>
   <array>
   <dict>
@@ -55,7 +55,7 @@
   <key>openTypeHheaLineGap</key>
   <integer>-0</integer>
   <key>openTypeNameDesigner</key>
-  <string>Florian Karsten</string>
+  <string>Florian Karsten, Ravid Balaliev, Alexander Saft</string>
   <key>openTypeNameDesignerURL</key>
   <string>https://fonts.floriankarsten.com</string>
   <key>openTypeNameLicense</key>
@@ -63,11 +63,11 @@
   <key>openTypeNameLicenseURL</key>
   <string>https://scripts.sil.org/OFL</string>
   <key>openTypeNameManufacturer</key>
-  <string>Florian Karsten</string>
+  <string>Alexander Saft</string>
   <key>openTypeNameManufacturerURL</key>
-  <string>https://fonts.floriankarsten.com</string>
+  <string>https://github.com/fend25</string>
   <key>openTypeNamePreferredFamilyName</key>
-  <string>Space Grotesk</string>
+  <string>Kosmos Grotesk</string>
   <key>openTypeNamePreferredSubfamilyName</key>
   <string>Bold</string>
   <key>openTypeNameVersion</key>
@@ -113,11 +113,11 @@
   <array>
   </array>
   <key>openTypeOS2TypoAscender</key>
-  <integer>700</integer>
+  <integer>984</integer>
   <key>openTypeOS2TypoDescender</key>
-  <integer>-214</integer>
+  <integer>-292</integer>
   <key>openTypeOS2TypoLineGap</key>
-  <integer>-0</integer>
+  <integer>0</integer>
   <key>openTypeOS2VendorID</key>
   <string>FK</string>
   <key>openTypeOS2WeightClass</key>
@@ -144,11 +144,11 @@
     <integer>510</integer>
   </array>
   <key>postscriptFontName</key>
-  <string>SpaceGrotesk-Bold</string>
+  <string>KosmosGrotesk-Bold</string>
   <key>postscriptForceBold</key>
   <false/>
   <key>postscriptFullName</key>
-  <string>Space Grotesk Bold</string>
+  <string>Kosmos Grotesk Bold</string>
   <key>postscriptIsFixedPitch</key>
   <false/>
   <key>postscriptOtherBlues</key>
@@ -175,9 +175,9 @@
   <key>postscriptWeightName</key>
   <string>Bold</string>
   <key>styleMapFamilyName</key>
-  <string>Space Grotesk</string>
+  <string>Kosmos Grotesk</string>
   <key>styleMapStyleName</key>
-  <string>regular</string>
+  <string>bold</string>
   <key>styleName</key>
   <string>Bold</string>
   <key>unitsPerEm</key>

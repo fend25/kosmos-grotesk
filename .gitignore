@@ -12,3 +12,6 @@
 # python / uv
 .venv/
 __pycache__/
+
+# demo build output
+demo/fonts/after.woff2
