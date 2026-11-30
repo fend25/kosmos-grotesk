@@ -8,3 +8,7 @@
 # minisite files
 /docs/node_modules
 /docs/package-lock.json
+
+# python / uv
+.venv/
+__pycache__/

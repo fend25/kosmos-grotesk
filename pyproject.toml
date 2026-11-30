@@ -1,0 +1,15 @@
+[project]
+name = "kosmos-grotesk-builder"
+version = "0.1.0"
+description = "Build toolchain for Kosmos Grotesk variable font"
+requires-python = ">=3.14"
+dependencies = [
+    "fonttools[woff]==4.68.0",
+    "ufo2ft==3.9.0",
+    "ufoLib2==0.19.1",
+]
+
+[tool.uv]
+package = false
+no-build = true
+exclude-newer = "2026-10-30T00:00:00Z"
