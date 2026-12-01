@@ -4,6 +4,6 @@
   <unicode hex="0412"/>
   <anchor x="138" y="350" name="stroke"/>
   <outline>
-    <component base="B" xOffset="-4" yOffset="-1"/>
+    <component base="B"/>
   </outline>
 </glyph>

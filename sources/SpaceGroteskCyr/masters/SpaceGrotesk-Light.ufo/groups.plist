@@ -283,6 +283,57 @@
     <string>Imacron.ss05</string>
     <string>Iogonek.ss05</string>
     <string>Itilde.ss05</string>
+    <string>Acyr</string>
+    <string>Becyr</string>
+    <string>Vecyr</string>
+    <string>Gecyr</string>
+    <string>Geupcyr</string>
+    <string>Gjecyr</string>
+    <string>Decyr</string>
+    <string>Djecyr</string>
+    <string>Iecyr</string>
+    <string>Iocyr</string>
+    <string>Eukrcyr</string>
+    <string>Zhecyr</string>
+    <string>Zecyr</string>
+    <string>Dzecyr</string>
+    <string>Icyr</string>
+    <string>Iukrcyr</string>
+    <string>Yukrcyr</string>
+    <string>Jecyr</string>
+    <string>Ishortcyr</string>
+    <string>Kacyr</string>
+    <string>Kjecyr</string>
+    <string>Elcyr</string>
+    <string>Ljecyr</string>
+    <string>Emcyr</string>
+    <string>Encyr</string>
+    <string>Njecyr</string>
+    <string>Ocyr</string>
+    <string>Pecyr</string>
+    <string>Ercyr</string>
+    <string>Escyr</string>
+    <string>Tecyr</string>
+    <string>Tshecyr</string>
+    <string>Ucyr</string>
+    <string>Ushortcyr</string>
+    <string>Efcyr</string>
+    <string>Hacyr</string>
+    <string>Tsecyr</string>
+    <string>Checyr</string>
+    <string>Dzhecyr</string>
+    <string>Shacyr</string>
+    <string>Shchacyr</string>
+    <string>Hardcyr</string>
+    <string>Ylongcyr</string>
+    <string>Softcyr</string>
+    <string>Ereversedcyr</string>
+    <string>Yucyr</string>
+    <string>Yacyr</string>
+    <string>Becyr.ss04</string>
+    <string>Vecyr.ss04</string>
+    <string>Iukrcyr.ss05</string>
+    <string>Yukrcyr.ss05</string>
   </array>
   <key>public.kern1.L_A</key>
   <array>

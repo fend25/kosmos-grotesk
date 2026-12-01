@@ -318,6 +318,8 @@
   <string>I_tilde.ss05.glif</string>
   <key>Iukrcyr</key>
   <string>I_ukrcyr.glif</string>
+  <key>Iukrcyr.ss05</key>
+  <string>I_ukrcyr.ss05.glif</string>
   <key>J</key>
   <string>J_.glif</string>
   <key>J.ss04</key>
@@ -652,6 +654,8 @@
   <string>Y_ucyr.glif</string>
   <key>Yukrcyr</key>
   <string>Y_ukrcyr.glif</string>
+  <key>Yukrcyr.ss05</key>
+  <string>Y_ukrcyr.ss05.glif</string>
   <key>Z</key>
   <string>Z_.glif</string>
   <key>Zacute</key>

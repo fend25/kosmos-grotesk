@@ -2,13 +2,14 @@
 <glyph name="Eukrcyr" format="2">
   <advance width="676"/>
   <unicode hex="0404"/>
+  <anchor x="340" y="700" name="top"/>
   <outline>
     <component base="C"/>
     <contour>
-      <point x="416" y="297" type="line"/>
       <point x="120" y="297" type="line"/>
-      <point x="120" y="417" type="line"/>
+      <point x="416" y="297" type="line"/>
       <point x="416" y="417" type="line"/>
+      <point x="120" y="417" type="line"/>
     </contour>
   </outline>
   <lib>

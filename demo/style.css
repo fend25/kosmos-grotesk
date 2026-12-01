@@ -498,6 +498,32 @@ kbd {
   border-radius: 3px;
 }
 
+/* Alphabet & Pangram Showcase */
+.alphabet-showcase {
+  container-type: inline-size;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-x: auto;
+}
+
+.alphabet-line {
+  font-size: 3.05cqi;
+  line-height: 1.28;
+  white-space: nowrap;
+  font-kerning: normal;
+}
+
+.alphabet-pangram {
+  margin-top: 4px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
 /* Section 3: Kerning & Specimen */
 .kern-custom-wrap {
   display: flex;
