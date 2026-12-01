@@ -218,19 +218,25 @@
     <!-- Секция 3: Кернинг и текстовый полигон -->
     <section class="panel">
       <div class="panel-head">
-        <h2>Матрица кернинга (автозамер GPOS в UPM) и наборный текст</h2>
-        <div class="kern-custom-wrap">
-          <label for="customPairInput" class="control-label">Своя пара:</label>
-          <input type="text" id="customPairInput" class="inline-input" value="Гд" maxlength="4">
-          <span class="mono-readout" id="customPairStat">0</span>
+        <div>
+          <h2>Палитра кернинга (группы Light 300 / Bold 700 с живой интерполяцией)</h2>
+          <span class="panel-note" id="kernBuildHint">Двигай ползунки 300 и 700 в любой группе — соседние карточки пересчитаются на текущем wght</span>
+        </div>
+        <div class="kern-toolbar-actions">
+          <div class="kern-custom-wrap">
+            <label for="customPairInput" class="control-label">Своя пара:</label>
+            <input type="text" id="customPairInput" class="inline-input" value="Гд" maxlength="4">
+            <span class="mono-readout" id="customPairStat">0</span>
+          </div>
+          <button type="button" class="chip-toggle" id="resetKernSlidersBtn" hidden>Сбросить</button>
+          <button type="button" class="reload-btn kern-copy-btn" id="copyKernDiffBtn" disabled>Скопировать правки (0)</button>
         </div>
       </div>
 
-      <div class="kern-group-label">Латинский эталон (существующий кернинг оригинала в UPM)</div>
+      <div class="kern-group-label">Латинский эталон (существующий кернинг Space Grotesk 2.0 в UPM на текущем wght)</div>
       <div class="kern-grid kern-grid-latin" id="kernGridLatin"></div>
 
-      <div class="kern-group-label">Кириллические диагностические пары (в исходнике форка везде 0 UPM)</div>
-      <div class="kern-grid" id="kernGridCyr"></div>
+      <div id="kernWorkbench" class="kern-workbench"></div>
 
       <div class="specimen-wrap">
         <div class="specimen-head">

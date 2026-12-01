@@ -363,13 +363,20 @@
     <string>Aring</string>
     <string>Aringacute</string>
     <string>Atilde</string>
+    <string>Acyr</string>
   </array>
   <key>public.kern1.L_B</key>
   <array>
     <string>B</string>
     <string>B.ss04</string>
+    <string>Becyr</string>
+    <string>Becyr.ss04</string>
     <string>Bstroke</string>
     <string>Bstroke.ss04</string>
+    <string>Dzecyr</string>
+    <string>Vecyr</string>
+    <string>Vecyr.ss04</string>
+    <string>Zecyr</string>
   </array>
   <key>public.kern1.L_C</key>
   <array>
@@ -380,6 +387,14 @@
     <string>Ccedillaacute</string>
     <string>Ccircumflex</string>
     <string>Cdotaccent</string>
+    <string>Escyr</string>
+    <string>Eukrcyr</string>
+  </array>
+  <key>public.kern1.L_Decyr</key>
+  <array>
+    <string>Decyr</string>
+    <string>Shchacyr</string>
+    <string>Tsecyr</string>
   </array>
   <key>public.kern1.L_E</key>
   <array>
@@ -408,6 +423,8 @@
     <string>Emacrongrave</string>
     <string>Eogonek</string>
     <string>Etilde</string>
+    <string>Iecyr</string>
+    <string>Iocyr</string>
     <string>OE</string>
   </array>
   <key>public.kern1.L_F</key>
@@ -424,8 +441,19 @@
     <string>Gdotaccent</string>
     <string>Gmacron</string>
   </array>
+  <key>public.kern1.L_Gecyr</key>
+  <array>
+    <string>Gecyr</string>
+    <string>Geupcyr</string>
+    <string>Gjecyr</string>
+  </array>
   <key>public.kern1.L_H</key>
   <array>
+    <string>Checyr</string>
+    <string>Dzhecyr</string>
+    <string>Elcyr</string>
+    <string>Emcyr</string>
+    <string>Encyr</string>
     <string>Eng</string>
     <string>H</string>
     <string>Hbar</string>
@@ -433,6 +461,9 @@
     <string>Hcircumflex</string>
     <string>Hdotbelow</string>
     <string>I</string>
+    <string>Icyr</string>
+    <string>Ishortcyr</string>
+    <string>Iukrcyr</string>
     <string>M</string>
     <string>Mdotbelow</string>
     <string>N</string>
@@ -443,6 +474,10 @@
     <string>Ndotbelow</string>
     <string>Nlinebelow</string>
     <string>Ntilde</string>
+    <string>Pecyr</string>
+    <string>Shacyr</string>
+    <string>Yacyr</string>
+    <string>Ylongcyr</string>
   </array>
   <key>public.kern1.L_I</key>
   <array>
@@ -465,6 +500,7 @@
     <string>Iinvertedbreve.ss05</string>
     <string>Imacron</string>
     <string>Itilde</string>
+    <string>Yukrcyr</string>
   </array>
   <key>public.kern1.L_JSerif</key>
   <array>
@@ -473,13 +509,17 @@
     <string>J</string>
     <string>Jacute</string>
     <string>Jcircumflex</string>
+    <string>Jecyr</string>
     <string>LJ</string>
     <string>NJ</string>
   </array>
   <key>public.kern1.L_K</key>
   <array>
     <string>K</string>
+    <string>Kacyr</string>
     <string>Kcommaaccent</string>
+    <string>Kjecyr</string>
+    <string>Zhecyr</string>
   </array>
   <key>public.kern1.L_L</key>
   <array>
@@ -505,6 +545,8 @@
     <string>Ddotbelow.ss04</string>
     <string>Dlinebelow</string>
     <string>Dlinebelow.ss04</string>
+    <string>Efcyr</string>
+    <string>Ereversedcyr</string>
     <string>Eth</string>
     <string>Eth.ss04</string>
     <string>O</string>
@@ -517,6 +559,7 @@
     <string>Ocircumflexgrave</string>
     <string>Ocircumflexhookabove</string>
     <string>Ocircumflextilde</string>
+    <string>Ocyr</string>
     <string>Odblgrave</string>
     <string>Odieresis</string>
     <string>Odieresismacron</string>
@@ -538,6 +581,7 @@
     <string>Otildemacron</string>
     <string>Q</string>
     <string>Schwa</string>
+    <string>Yucyr</string>
   </array>
   <key>public.kern1.L_Ohorn</key>
   <array>
@@ -550,6 +594,7 @@
   </array>
   <key>public.kern1.L_P</key>
   <array>
+    <string>Ercyr</string>
     <string>P</string>
   </array>
   <key>public.kern1.L_R</key>
@@ -595,6 +640,15 @@
     <string>Imacron.ss05</string>
     <string>Iogonek.ss05</string>
     <string>Itilde.ss05</string>
+    <string>Iukrcyr.ss05</string>
+    <string>Yukrcyr.ss05</string>
+  </array>
+  <key>public.kern1.L_Softcyr</key>
+  <array>
+    <string>Hardcyr</string>
+    <string>Ljecyr</string>
+    <string>Njecyr</string>
+    <string>Softcyr</string>
   </array>
   <key>public.kern1.L_T</key>
   <array>
@@ -604,6 +658,7 @@
     <string>Tcedilla</string>
     <string>Tcommaaccent</string>
     <string>Tdotbelow</string>
+    <string>Tecyr</string>
     <string>Tlinebelow</string>
   </array>
   <key>public.kern1.L_U</key>
@@ -638,6 +693,11 @@
     <string>Utilde</string>
     <string>Utildeacute</string>
   </array>
+  <key>public.kern1.L_Ucyr</key>
+  <array>
+    <string>Ucyr</string>
+    <string>Ushortcyr</string>
+  </array>
   <key>public.kern1.L_Uhorn</key>
   <array>
     <string>Uhorn</string>
@@ -661,6 +721,7 @@
   </array>
   <key>public.kern1.L_X</key>
   <array>
+    <string>Hacyr</string>
     <string>X</string>
   </array>
   <key>public.kern1.L_Y</key>
@@ -703,6 +764,7 @@
     <string>acircumflexgrave</string>
     <string>acircumflexhookabove</string>
     <string>acircumflextilde</string>
+    <string>acyr</string>
     <string>adblgrave</string>
     <string>adieresis</string>
     <string>adotbelow</string>
@@ -732,6 +794,7 @@
     <string>acircumflexgrave.ss01</string>
     <string>acircumflexhookabove.ss01</string>
     <string>acircumflextilde.ss01</string>
+    <string>acyr.ss01</string>
     <string>adblgrave.ss01</string>
     <string>adieresis.ss01</string>
     <string>adotbelow.ss01</string>
@@ -753,6 +816,12 @@
   <key>public.kern1.L_brevecomb</key>
   <array>
     <string>breve</string>
+  </array>
+  <key>public.kern1.L_decyr</key>
+  <array>
+    <string>decyr</string>
+    <string>shchacyr</string>
+    <string>tsecyr</string>
   </array>
   <key>public.kern1.L_eight</key>
   <array>
@@ -835,6 +904,17 @@
     <string>gdotaccent.ss02</string>
     <string>gmacron.ss02</string>
   </array>
+  <key>public.kern1.L_gecyr</key>
+  <array>
+    <string>gecyr</string>
+    <string>geupcyr</string>
+    <string>gjecyr</string>
+  </array>
+  <key>public.kern1.L_guillemet</key>
+  <array>
+    <string>guillemetleft</string>
+    <string>guillemetleft.case</string>
+  </array>
   <key>public.kern1.L_hyphen</key>
   <array>
     <string>emdash</string>
@@ -872,6 +952,8 @@
     <string>jacute</string>
     <string>lj</string>
     <string>nj</string>
+    <string>iukrcyr</string>
+    <string>jecyr</string>
   </array>
   <key>public.kern1.L_iwide</key>
   <array>
@@ -885,12 +967,16 @@
     <string>imacron</string>
     <string>itilde</string>
     <string>jcircumflex</string>
+    <string>yukrcyr</string>
   </array>
   <key>public.kern1.L_k</key>
   <array>
     <string>k</string>
+    <string>kacyr</string>
     <string>kcommaaccent</string>
     <string>kgreenlandic</string>
+    <string>kjecyr</string>
+    <string>zhecyr</string>
   </array>
   <key>public.kern1.L_l</key>
   <array>
@@ -936,6 +1022,19 @@
     <string>ndotbelow</string>
     <string>nlinebelow</string>
     <string>ntilde</string>
+    <string>checyr</string>
+    <string>djecyr</string>
+    <string>dzhecyr</string>
+    <string>elcyr</string>
+    <string>emcyr</string>
+    <string>encyr</string>
+    <string>icyr</string>
+    <string>ishortcyr</string>
+    <string>pecyr</string>
+    <string>shacyr</string>
+    <string>tshecyr</string>
+    <string>yacyr</string>
+    <string>ylongcyr</string>
   </array>
   <key>public.kern1.L_nine</key>
   <array>
@@ -1032,6 +1131,23 @@
     <string>p</string>
     <string>schwa</string>
     <string>thorn</string>
+    <string>becyr</string>
+    <string>dzecyr</string>
+    <string>efcyr</string>
+    <string>ercyr</string>
+    <string>ereversedcyr</string>
+    <string>escyr</string>
+    <string>eukrcyr</string>
+    <string>hardcyr</string>
+    <string>iecyr</string>
+    <string>iocyr</string>
+    <string>ljecyr</string>
+    <string>njecyr</string>
+    <string>ocyr</string>
+    <string>softcyr</string>
+    <string>vecyr</string>
+    <string>yucyr</string>
+    <string>zecyr</string>
   </array>
   <key>public.kern1.L_ohorn</key>
   <array>
@@ -1169,6 +1285,10 @@
     <string>tdotbelow</string>
     <string>tlinebelow</string>
   </array>
+  <key>public.kern1.L_tecyr</key>
+  <array>
+    <string>tecyr</string>
+  </array>
   <key>public.kern1.L_three</key>
   <array>
     <string>three</string>
@@ -1259,6 +1379,8 @@
     <string>yhookabove</string>
     <string>ymacron</string>
     <string>ytilde</string>
+    <string>ucyr</string>
+    <string>ushortcyr</string>
   </array>
   <key>public.kern1.L_uhorn</key>
   <array>
@@ -1271,6 +1393,7 @@
   </array>
   <key>public.kern1.L_v</key>
   <array>
+    <string>ucyr.ss03</string>
     <string>v</string>
     <string>y.ss03</string>
     <string>yacute.ss03</string>
@@ -1293,6 +1416,7 @@
   </array>
   <key>public.kern1.L_x</key>
   <array>
+    <string>hacyr</string>
     <string>x</string>
   </array>
   <key>public.kern1.L_z</key>
@@ -1368,6 +1492,17 @@
     <string>Aring</string>
     <string>Aringacute</string>
     <string>Atilde</string>
+    <string>Acyr</string>
+  </array>
+  <key>public.kern2.R_Checyr</key>
+  <array>
+    <string>Checyr</string>
+  </array>
+  <key>public.kern2.R_Decyr</key>
+  <array>
+    <string>Decyr</string>
+    <string>Elcyr</string>
+    <string>Ljecyr</string>
   </array>
   <key>public.kern2.R_H</key>
   <array>
@@ -1450,6 +1585,30 @@
     <string>Rlinebelow</string>
     <string>Thorn</string>
     <string>uni1E5C</string>
+    <string>Becyr.ss04</string>
+    <string>Dzhecyr</string>
+    <string>Emcyr</string>
+    <string>Encyr</string>
+    <string>Ercyr</string>
+    <string>Gecyr</string>
+    <string>Geupcyr</string>
+    <string>Gjecyr</string>
+    <string>Icyr</string>
+    <string>Iecyr</string>
+    <string>Iocyr</string>
+    <string>Ishortcyr</string>
+    <string>Iukrcyr</string>
+    <string>Kacyr</string>
+    <string>Kjecyr</string>
+    <string>Njecyr</string>
+    <string>Pecyr</string>
+    <string>Shacyr</string>
+    <string>Shchacyr</string>
+    <string>Softcyr</string>
+    <string>Tsecyr</string>
+    <string>Vecyr.ss04</string>
+    <string>Ylongcyr</string>
+    <string>Yucyr</string>
   </array>
   <key>public.kern2.R_I</key>
   <array>
@@ -1472,6 +1631,7 @@
     <string>Imacron</string>
     <string>Itilde</string>
     <string>uni1E38</string>
+    <string>Yukrcyr</string>
   </array>
   <key>public.kern2.R_J</key>
   <array>
@@ -1481,6 +1641,7 @@
     <string>Jacute.ss04</string>
     <string>Jcircumflex</string>
     <string>Jcircumflex.ss04</string>
+    <string>Jecyr</string>
   </array>
   <key>public.kern2.R_JSerif</key>
   <array>
@@ -1541,9 +1702,14 @@
     <string>Otildemacron</string>
     <string>Q</string>
     <string>Schwa</string>
+    <string>Efcyr</string>
+    <string>Escyr</string>
+    <string>Eukrcyr</string>
+    <string>Ocyr</string>
   </array>
   <key>public.kern2.R_S</key>
   <array>
+    <string>Dzecyr</string>
     <string>S</string>
     <string>Sacute</string>
     <string>Sacutedotaccent</string>
@@ -1581,16 +1747,24 @@
     <string>Imacron.ss05</string>
     <string>Iogonek.ss05</string>
     <string>Itilde.ss05</string>
+    <string>Becyr</string>
+    <string>Iukrcyr.ss05</string>
+    <string>Vecyr</string>
+    <string>Yukrcyr.ss05</string>
   </array>
   <key>public.kern2.R_T</key>
   <array>
+    <string>Djecyr</string>
+    <string>Hardcyr</string>
     <string>T</string>
     <string>Tbar</string>
     <string>Tcaron</string>
     <string>Tcedilla</string>
     <string>Tcommaaccent</string>
     <string>Tdotbelow</string>
+    <string>Tecyr</string>
     <string>Tlinebelow</string>
+    <string>Tshecyr</string>
   </array>
   <key>public.kern2.R_U</key>
   <array>
@@ -1625,6 +1799,11 @@
     <string>Utilde</string>
     <string>Utildeacute</string>
   </array>
+  <key>public.kern2.R_Ucyr</key>
+  <array>
+    <string>Ucyr</string>
+    <string>Ushortcyr</string>
+  </array>
   <key>public.kern2.R_V</key>
   <array>
     <string>V</string>
@@ -1639,6 +1818,7 @@
   </array>
   <key>public.kern2.R_X</key>
   <array>
+    <string>Hacyr</string>
     <string>X</string>
   </array>
   <key>public.kern2.R_Y</key>
@@ -1654,6 +1834,10 @@
     <string>Ymacron</string>
     <string>Ytilde</string>
   </array>
+  <key>public.kern2.R_Yacyr</key>
+  <array>
+    <string>Yacyr</string>
+  </array>
   <key>public.kern2.R_Z</key>
   <array>
     <string>Z</string>
@@ -1661,6 +1845,15 @@
     <string>Zcaron</string>
     <string>Zdotaccent</string>
     <string>Zdotbelow</string>
+  </array>
+  <key>public.kern2.R_Zecyr</key>
+  <array>
+    <string>Ereversedcyr</string>
+    <string>Zecyr</string>
+  </array>
+  <key>public.kern2.R_Zhecyr</key>
+  <array>
+    <string>Zhecyr</string>
   </array>
   <key>public.kern2.R_a</key>
   <array>
@@ -1679,6 +1872,7 @@
     <string>acircumflexgrave</string>
     <string>acircumflexhookabove</string>
     <string>acircumflextilde</string>
+    <string>acyr</string>
     <string>adblgrave</string>
     <string>adieresis</string>
     <string>adotbelow</string>
@@ -1702,6 +1896,16 @@
   <key>public.kern2.R_brevecomb</key>
   <array>
     <string>breve</string>
+  </array>
+  <key>public.kern2.R_checyr</key>
+  <array>
+    <string>checyr</string>
+  </array>
+  <key>public.kern2.R_decyr</key>
+  <array>
+    <string>decyr</string>
+    <string>elcyr</string>
+    <string>ljecyr</string>
   </array>
   <key>public.kern2.R_eight</key>
   <array>
@@ -1779,6 +1983,11 @@
     <string>gdotaccent.ss02</string>
     <string>gmacron.ss02</string>
   </array>
+  <key>public.kern2.R_guillemet</key>
+  <array>
+    <string>guillemetright</string>
+    <string>guillemetright.case</string>
+  </array>
   <key>public.kern2.R_hbar</key>
   <array>
     <string>bstroke</string>
@@ -1817,6 +2026,8 @@
     <string>rdblgrave</string>
     <string>rinvertedbreve</string>
     <string>uni1E5D</string>
+    <string>iukrcyr</string>
+    <string>jecyr</string>
   </array>
   <key>public.kern2.R_iwide</key>
   <array>
@@ -1830,10 +2041,13 @@
     <string>imacron</string>
     <string>itilde</string>
     <string>jcircumflex</string>
+    <string>yukrcyr</string>
   </array>
   <key>public.kern2.R_l</key>
   <array>
     <string>b</string>
+    <string>becyr</string>
+    <string>djecyr</string>
     <string>h</string>
     <string>hbrevebelow</string>
     <string>hcircumflex</string>
@@ -1849,6 +2063,7 @@
     <string>llinebelow</string>
     <string>napostrophe</string>
     <string>thorn</string>
+    <string>tshecyr</string>
     <string>uni1E39</string>
   </array>
   <key>public.kern2.R_lslash</key>
@@ -1878,6 +2093,26 @@
     <string>rcommaaccent</string>
     <string>rdotbelow</string>
     <string>rlinebelow</string>
+    <string>dzhecyr</string>
+    <string>emcyr</string>
+    <string>encyr</string>
+    <string>ercyr</string>
+    <string>gecyr</string>
+    <string>geupcyr</string>
+    <string>gjecyr</string>
+    <string>icyr</string>
+    <string>ishortcyr</string>
+    <string>kacyr</string>
+    <string>kjecyr</string>
+    <string>njecyr</string>
+    <string>pecyr</string>
+    <string>shacyr</string>
+    <string>shchacyr</string>
+    <string>softcyr</string>
+    <string>tsecyr</string>
+    <string>vecyr</string>
+    <string>ylongcyr</string>
+    <string>yucyr</string>
   </array>
   <key>public.kern2.R_nine</key>
   <array>
@@ -2014,6 +2249,13 @@
     <string>otildemacron</string>
     <string>q</string>
     <string>schwa</string>
+    <string>acyr.ss01</string>
+    <string>efcyr</string>
+    <string>escyr</string>
+    <string>eukrcyr</string>
+    <string>iecyr</string>
+    <string>iocyr</string>
+    <string>ocyr</string>
   </array>
   <key>public.kern2.R_one</key>
   <array>
@@ -2064,6 +2306,7 @@
   </array>
   <key>public.kern2.R_s</key>
   <array>
+    <string>dzecyr</string>
     <string>s</string>
     <string>sacute</string>
     <string>sacutedotaccent</string>
@@ -2139,6 +2382,11 @@
     <string>tcommaaccent</string>
     <string>tdotbelow</string>
     <string>tlinebelow</string>
+  </array>
+  <key>public.kern2.R_tecyr</key>
+  <array>
+    <string>hardcyr</string>
+    <string>tecyr</string>
   </array>
   <key>public.kern2.R_three</key>
   <array>
@@ -2226,9 +2474,12 @@
     <string>yhookabove</string>
     <string>ymacron</string>
     <string>ytilde</string>
+    <string>ucyr</string>
+    <string>ushortcyr</string>
   </array>
   <key>public.kern2.R_v</key>
   <array>
+    <string>ucyr.ss03</string>
     <string>v</string>
     <string>y.ss03</string>
     <string>yacute.ss03</string>
@@ -2251,7 +2502,12 @@
   </array>
   <key>public.kern2.R_x</key>
   <array>
+    <string>hacyr</string>
     <string>x</string>
+  </array>
+  <key>public.kern2.R_yacyr</key>
+  <array>
+    <string>yacyr</string>
   </array>
   <key>public.kern2.R_z</key>
   <array>
@@ -2260,6 +2516,15 @@
     <string>zcaron</string>
     <string>zdotaccent</string>
     <string>zdotbelow</string>
+  </array>
+  <key>public.kern2.R_zecyr</key>
+  <array>
+    <string>ereversedcyr</string>
+    <string>zecyr</string>
+  </array>
+  <key>public.kern2.R_zhecyr</key>
+  <array>
+    <string>zhecyr</string>
   </array>
   <key>public.kern2.R_zero</key>
   <array>
